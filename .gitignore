@@ -9,6 +9,9 @@ xcuserdata/
 .build/
 .swiftpm/
 
+# Packaging
+dist/
+
 # CocoaPods / Carthage
 Pods/
 Carthage/Build/
