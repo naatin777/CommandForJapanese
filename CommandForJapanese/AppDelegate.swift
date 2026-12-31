@@ -12,7 +12,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         configureApplication()
         setupCommandKeyHandling()
         setupStatusBar()
-        openSettings()
     }
 
     func applicationWillTerminate(_: Notification) {
